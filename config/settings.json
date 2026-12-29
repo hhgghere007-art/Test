@@ -1,0 +1,17 @@
+{
+  "esp_players": true,
+  "esp_items": false,
+  "esp_skeleton": true,
+  "esp_health": true,
+  "esp_distance": true,
+  "esp_names": true,
+  "aim_enabled": false,
+  "magic_bullet": false,
+  "aim_sensitivity": 0.5,
+  "aim_smoothing": 0.3,
+  "aim_fov": 180.0,
+  "bullet_speed": 800.0,
+  "max_distance": 300.0,
+  "box_color": "#FF00FF00",
+  "line_color": "#FFFF0000"
+}

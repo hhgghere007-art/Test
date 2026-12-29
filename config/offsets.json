@@ -1,0 +1,15 @@
+{
+  "_comment": "Fill these for your game build. Hex strings.",
+  "game_module": "libil2cpp.so",
+  "player_list_chain": "0x0,0x0",
+  "player_count_off": "0x0",
+  "player_stride": "0x0",
+  "player_pos_off": "0x0",
+  "player_health_off": "0x0",
+  "player_team_off": "0x0",
+  "player_name_off": "0x0",
+  "view_matrix_off": "0x0",
+  "aim_function_sig": "",
+  "aim_function_mask": "",
+  "magic_bullet_off": "0x0"
+}
