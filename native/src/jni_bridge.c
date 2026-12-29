@@ -3,6 +3,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <math.h>
+#include <math.h>
 #include "mem_engine.h"
 #include "esp.h"
 #include "aim.h"
